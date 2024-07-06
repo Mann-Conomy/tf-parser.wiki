@@ -1,0 +1,1 @@
+A Node.js parser for converting Team Fortress 2 game files to JSON objects.
